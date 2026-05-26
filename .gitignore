@@ -1,0 +1,25 @@
+# Backend
+backend/.env
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+*.pyo
+
+# React Native / Expo
+app/node_modules/
+app/.expo/
+app/dist/
+app/web-build/
+
+# Flutter (proxima version)
+flutter_app/.dart_tool/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/build/
+flutter_app/.packages
+flutter_app/pubspec.lock
+
+# Sistema
+.DS_Store
+*.log
